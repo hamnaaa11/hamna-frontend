@@ -11,7 +11,7 @@ afterEach(() => {
 describe('React Frontend App', () => {
   it('displays the assignment heading', () => {
     render(<App />);
-    expect(screen.getByText('Cloud computing assignment')).toBeInTheDocument();
+    expect(screen.getByText('Wrong heading')).toBeInTheDocument();
   });
 
   it('displays the React Docker heading', () => {
